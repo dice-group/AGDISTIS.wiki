@@ -1,5 +1,3 @@
-## Running the webservice on your own
-
 ### Get the knowledge base
 The important data for runnning AGDISTIS is stored in a Lucene 4.5.1 Index.
 
