@@ -1,4 +1,3 @@
-## Asking the webservice
 We deployed AGDISTIS as a RESTful service reachable via the following command:
 
 ```shell
