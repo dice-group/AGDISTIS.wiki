@@ -1,9 +1,9 @@
 # Welcome to the AGDISTIS wiki!
 
-1. [What is AGDISTIS?](https://github.com/AKSW/AGDISTIS/wiki/1_What-is-AGDISTIS)
-2. [Asking the AGDISTIS webservice](https://github.com/AKSW/AGDISTIS/wiki/2_Asking-the-webservice)
-3. [Running your own AGDISTIS webservice](https://github.com/AKSW/AGDISTIS/wiki/3_Running-the-webservice)
-4. [Improvement ideas for AGIDISTIS ](https://github.com/AKSW/AGDISTIS/wiki/4_Possible-Improvements-of-AGDISTIS)
+1. [What is AGDISTIS?](https://github.com/AKSW/AGDISTIS/wiki/1-What-is-AGDISTIS)
+2. [Asking the AGDISTIS webservice](https://github.com/AKSW/AGDISTIS/wiki/2-Asking-the-webservice)
+3. [Running your own AGDISTIS webservice](https://github.com/AKSW/AGDISTIS/wiki/3-Running-the-webservice)
+4. [Improvement ideas for AGIDISTIS ](https://github.com/AKSW/AGDISTIS/wiki/4-Possible-Improvements-of-AGDISTIS)
 
 ## NEWS
 ### 15.09.2014
