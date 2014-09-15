@@ -13,3 +13,14 @@ AGDISTIS is now more efficient, faster and especially easier to configure.
 ### 12.09.2014
 * we are currently improving maintainability of AGDISTIS by doing a light version of it
 * for all experiments as described in "AGDISTIS - Graph-Based Disambiguation of Named Entities using Linked Data by Ricardo Usbeck, Axel-Cyrille Ngonga Ngomo, Sören Auer, Daniel Gerber und Andreas Both in International Semantic Web Conference" have a look at commit #80 or release v0.0.1
+
+### 02.07.2014 
+
+Since <b>July 2014</b> we also provide a Chinese endpoint:
+```shell
+curl --data-urlencode "text='The <entity>shanghai</entity> in <entity>北京市</entity>.'" -d type='agdistis' http://139.18.2.164:8080/AGDISTIS_ZH
+```
+and a German endpoint: 
+```shell
+curl --data-urlencode "text='Die Stadt <entity>Dresden</entity> liegt in <entity>Sachsen</entity>.'" -d type='agdistis' http://139.18.2.164:8080/AGDISTIS_DE
+```
