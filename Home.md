@@ -6,6 +6,9 @@
 4. [Improvement ideas for AGIDISTIS ](https://github.com/AKSW/AGDISTIS/wiki/4-Possible-Improvements-of-AGDISTIS)
 
 ## NEWS
+### 16.09.2014
+Short news: the English version of AGDISTIS has been called **63664** times since deployment in October 2013. Sofar the German and the Chinese endpoint of AGDISTIS have been called 301 respectively 168 times since July 2014.
+
 ### 15.09.2014
 [New version released!](https://github.com/AKSW/AGDISTIS/releases/tag/v0.1.0)
 
