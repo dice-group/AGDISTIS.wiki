@@ -1,15 +1,21 @@
-### Get the knowledge base
-The important data for runnning AGDISTIS is stored in a Lucene 4.5.1 Index.
-
-An index comprising needed data to link to DBpedia can be found <a href="http://139.18.2.164/rusbeck/agdistis/indexdbpedia_en.7z">here</a>.
-
 ### Run your own webservice
 
-1) Download the english DBpedia index from <a href="http://139.18.2.164/rusbeck/agdistis/indexdbpedia_en.7z">here</a> and decompress it.
+1) Download AGDISTIS
+```shell
+git clone https://github.com/AKSW/AGDISTIS.git
+```
 
-2) Edit the config/agdistis.properties file according to your settings.
+2) The important data for runnning AGDISTIS on DBpedia is stored in a Lucene 4.4 Index. You should **download one of** the following indizes into you AGDISTIS clone:
+```shell
+cd AGDISTIS
+wget http://139.18.2.164/rusbeck/agdistis/en/indexdbpedia_en_2014.7z
+wget http://139.18.2.164/rusbeck/agdistis/de/indexdbpedia_de_2014.7z
+wget http://139.18.2.164/rusbeck/agdistis/zh/zh_index_vDBpedia39.7z
+```
 
-3) For running AGDISTIS on your machine go to the root directory of AGDISTIS and execute
+3) Edit the config/agdistis.properties file according to your settings.
+
+4) For running AGDISTIS on your machine go to the root directory of AGDISTIS and execute
 
 ```shell
 mvn tomcat:run 
@@ -33,8 +39,32 @@ wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/en/disambiguations_
 wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/en/labels_en.ttl.bz2
 wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/en/redirects_transitive_en.ttl.bz2
 ```
+or for German DBpedia:
+```shell
+wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/de/instance_types_de.ttl.bz2
+wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/de/mappingbased_properties_de.ttl.bz2
+wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/de/specific_mappingbased_properties_de.ttl.bz2
+wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/de/disambiguations_de.ttl.bz2
+wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/de/labels_de.ttl.bz2
+wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/de/redirects_transitive_de.ttl.bz2
+```
+The chinese DBpedia version 2014 is incomplete as of 09/16/2014. Therefore, we provide the needed files on our server and some on the central DBpedia server. (disambiguations_zh.ttl, instance_types_zh.ttl is missing at all):
+```shell
+%wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/zh/instance_types_zh.ttl.bz2
+wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/zh/mappingbased_properties_zh.ttl.bz2
+wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/zh/specific_mappingbased_properties_zh.ttl.bz2
+wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/zh/labels_zh.ttl.bz2
+wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/zh/redirects_transitive_zh.ttl.bz2
+```
 
-and then run
+Afterwards you need to configure the config/agdistis.properties file according to your prefered knowledge base. Especially, configure those two lines:
+```shell
+folderWithTTLFiles=</Path/to/folder>
+surfaceFormTSV=</Path/to/folder/surfaceforms/tsv/OPTIONAL>
+```
+and then run:
 ```shell
 mvn exec:java -Dexec.mainClass="org.aksw.agdistis.util.TripleIndexCreator"
 ```
+
+**If you have any issues, please let us know!**
