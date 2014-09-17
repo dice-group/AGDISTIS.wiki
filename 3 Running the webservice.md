@@ -10,7 +10,8 @@ git clone https://github.com/AKSW/AGDISTIS.git
 cd AGDISTIS
 wget http://139.18.2.164/rusbeck/agdistis/en/indexdbpedia_en_2014.7z
 wget http://139.18.2.164/rusbeck/agdistis/de/indexdbpedia_de_2014.7z
-wget http://139.18.2.164/rusbeck/agdistis/zh/zh_index_vDBpedia39.7z
+wget http://139.18.2.164/rusbeck/agdistis/zh/indexdbpedia_zh_2014.7z
+
 ```
 
 3) Edit the config/agdistis.properties file according to your settings.
