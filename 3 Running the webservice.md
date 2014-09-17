@@ -48,13 +48,9 @@ wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/de/disambiguations_
 wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/de/labels_de.ttl.bz2
 wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/de/redirects_transitive_de.ttl.bz2
 ```
-The chinese DBpedia version 2014 is incomplete as of 09/16/2014. Therefore, we provide the needed files on our server and some on the central DBpedia server. (disambiguations_zh.ttl, instance_types_zh.ttl is missing at all):
+The chinese DBpedia version 2014 is incomplete as of 09/16/2014. Therefore, we provide the needed files on our server and some on the central DBpedia server. (disambiguations_zh.ttl is missing at all):
 ```shell
-%wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/zh/instance_types_zh.ttl.bz2
-wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/zh/mappingbased_properties_zh.ttl.bz2
-wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/zh/specific_mappingbased_properties_zh.ttl.bz2
-wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/zh/labels_zh.ttl.bz2
-wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/zh/redirects_transitive_zh.ttl.bz2
+wget http://139.18.2.164/rusbeck/agdistis/zh/zh_resources_files_for_index_v2014.zip.zip
 ```
 
 Afterwards you need to configure the config/agdistis.properties file according to your prefered knowledge base. Especially, configure those two lines:
