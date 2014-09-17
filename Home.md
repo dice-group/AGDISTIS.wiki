@@ -4,7 +4,6 @@
 2. [Asking the AGDISTIS webservice](https://github.com/AKSW/AGDISTIS/wiki/2-Asking-the-webservice)
 3. [Running your own AGDISTIS webservice](https://github.com/AKSW/AGDISTIS/wiki/3-Running-the-webservice)
 4. [Improvement ideas for AGIDISTIS ](https://github.com/AKSW/AGDISTIS/wiki/4-Possible-Improvements-of-AGDISTIS)
-
 ## NEWS
 ### 16.09.2014
 Short news: the English version of AGDISTIS has been called **63664** times since deployment in October 2013. Sofar the German and the Chinese endpoint of AGDISTIS have been called 301 respectively 168 times since July 2014.
@@ -27,3 +26,5 @@ and a German endpoint:
 ```shell
 curl --data-urlencode "text='Die Stadt <entity>Dresden</entity> liegt in <entity>Sachsen</entity>.'" -d type='agdistis' http://139.18.2.164:8080/AGDISTIS_DE
 ```
+
+![](http://139.18.2.164/rusbeck/agdistis/agdistislogo.png)
