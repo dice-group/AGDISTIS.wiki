@@ -5,6 +5,11 @@
 3. [Running your own AGDISTIS webservice](https://github.com/AKSW/AGDISTIS/wiki/3-Running-the-webservice)
 4. [Improvement ideas for AGIDISTIS ](https://github.com/AKSW/AGDISTIS/wiki/4-Possible-Improvements-of-AGDISTIS)
 ## NEWS
+### 22.09.2014
+Try out our new demo of AGDISTIS: [http://agdistis.aksw.org/demo](http://agdistis.aksw.org/demo)
+ * Updated to DBpedia 2014
+ * Faster CSS and JS
+
 ### 16.09.2014
 Short news: the English version of AGDISTIS has been called **63664** times since deployment in October 2013. Sofar the German and the Chinese endpoint of AGDISTIS have been called 301 respectively 168 times since July 2014.
 
