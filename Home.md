@@ -4,6 +4,7 @@
 2. [Asking the AGDISTIS webservice](https://github.com/AKSW/AGDISTIS/wiki/2-Asking-the-webservice)
 3. [Running your own AGDISTIS webservice](https://github.com/AKSW/AGDISTIS/wiki/3-Running-the-webservice)
 4. [Improvement ideas for AGIDISTIS ](https://github.com/AKSW/AGDISTIS/wiki/4-Possible-Improvements-of-AGDISTIS)
+
 ## NEWS
 ### 22.09.2014
 Try out our new demo of AGDISTIS: [http://agdistis.aksw.org/demo](http://agdistis.aksw.org/demo)
