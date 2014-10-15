@@ -1,6 +1,8 @@
 ## Michaels + Ricardos ideas
  * use NER-Tagger to predefine classes used for domain fitting
     * person names should match exactly (watch out for second names)
+    * give persons there first names also as surface form
+         (Michelle Obama example.)
     * places?
  * Label preprocessing (introduce several label variants for one mentioning instead of operating on one, add score to them maybe)
     * lemmatising
