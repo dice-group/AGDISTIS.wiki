@@ -25,3 +25,5 @@
 
 ## Axels Ideas
  * mögliche Erweiterung von Agdistis: Man kann den Links Gewichte geben (more frequent = smaller weight)
+ * initial statt 1/n HITS score -> prominence der knoten bzw graph summary and die edges
+ * oder abschließend noch den score mit der prominence multiplizieren
