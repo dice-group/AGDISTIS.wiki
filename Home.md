@@ -6,6 +6,10 @@
 4. [Improvement ideas for AGIDISTIS ](https://github.com/AKSW/AGDISTIS/wiki/4-Possible-Improvements-of-AGDISTIS)
 
 ## NEWS
+### 21.10.2014
+
+We present the AGDISTIS demo at Stand 79 at ISWC 2014. Visit us! Discuss with us!
+
 ### 22.09.2014
 Try out our new demo of AGDISTIS: [http://agdistis.aksw.org/demo](http://agdistis.aksw.org/demo)
  * Updated to DBpedia 2014
