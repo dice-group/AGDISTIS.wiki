@@ -6,6 +6,11 @@
 4. [Improvement ideas for AGIDISTIS ](https://github.com/AKSW/AGDISTIS/wiki/4-Possible-Improvements-of-AGDISTIS)
 
 ## NEWS
+
+### 23.10.2014
+
+We won the **Best Research Paper Award** at ISWC 2014. Read more here: http://blog.aksw.org/2014/aksw-successful-at-iswc2014/
+
 ### 21.10.2014
 
 We present the AGDISTIS demo at Stand 79 at ISWC 2014. Visit us! Discuss with us!
