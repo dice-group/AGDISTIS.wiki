@@ -18,3 +18,7 @@ curl --data-urlencode "text='The <entity>shanghai</entity> in <entity>北京市<
 
 curl --data-urlencode "text='Die Stadt <entity>Dresden</entity> liegt in <entity>Sachsen</entity>.'" -d type='agdistis' http://139.18.2.164:8080/AGDISTIS_DE
 ```
+
+### Disclaimer
+
+The deployed webservice does not reflect the optimal parametrization of AGDISTIS as published.
