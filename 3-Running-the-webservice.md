@@ -64,4 +64,6 @@ and then run:
 mvn exec:java -Dexec.mainClass="org.aksw.agdistis.util.TripleIndexCreator"
 ```
 
+Surface forms are available from here: http://139.18.2.164/rusbeck/agdistis/surfaceforms/
+These files were created by D. Gerber :http://aksw.org/Projects/BOA.html
 **If you have any issues, please let us know!**
