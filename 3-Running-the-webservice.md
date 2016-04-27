@@ -54,7 +54,7 @@ The chinese DBpedia version 2014 is incomplete as of 09/16/2014. Therefore, we p
 wget http://139.18.2.164/rusbeck/agdistis/zh/zh_resources_files_for_index_v2014.zip.zip
 ```
 
-Afterwards you need to configure the config/agdistis.properties file according to your prefered knowledge base. Especially, configure those two lines:
+Afterwards you need to configure the config/agdistis.en.properties file according to your prefered knowledge base. Especially, configure those two lines:
 ```shell
 folderWithTTLFiles=</Path/to/folder>
 surfaceFormTSV=</Path/to/folder/surfaceforms/tsv/OPTIONAL>
