@@ -14,7 +14,7 @@ wget http://139.18.2.164/rusbeck/agdistis/zh/indexdbpedia_zh_2014.7z
 
 ```
 
-3) Edit the config/agdistis.properties file according to your settings.
+3) Edit the src/main/resources/config/agdistis.properties file according to your settings.
 
 4) For running AGDISTIS on your machine go to the root directory of AGDISTIS and execute
 
