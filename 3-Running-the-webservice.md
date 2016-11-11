@@ -8,9 +8,9 @@ git clone https://github.com/AKSW/AGDISTIS.git
 2) The important data for runnning AGDISTIS on DBpedia is stored in a Lucene 4.4 Index. You should **download one of** the following indizes into you AGDISTIS clone:
 ```shell
 cd AGDISTIS
-wget http://139.18.2.164/rusbeck/agdistis/en/indexdbpedia_en_2014.7z
-wget http://139.18.2.164/rusbeck/agdistis/de/indexdbpedia_de_2014.7z
-wget http://139.18.2.164/rusbeck/agdistis/zh/indexdbpedia_zh_2014.7z
+wget http://titan.informatik.uni-leipzig.de/rusbeck/agdistis/en/indexdbpedia_en_2014.7z
+wget http://titan.informatik.uni-leipzig.de/rusbeck/agdistis/de/indexdbpedia_de_2014.7z
+wget http://titan.informatik.uni-leipzig.de/rusbeck/agdistis/zh/indexdbpedia_zh_2014.7z
 
 ```
 
@@ -51,7 +51,7 @@ wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/de/redirects_transi
 ```
 The chinese DBpedia version 2014 is incomplete as of 09/16/2014. Therefore, we provide the needed files on our server and some on the central DBpedia server. (disambiguations_zh.ttl is missing at all):
 ```shell
-wget http://139.18.2.164/rusbeck/agdistis/zh/zh_resources_files_for_index_v2014.zip.zip
+wget http://titan.informatik.uni-leipzig.de/rusbeck/agdistis/zh/zh_resources_files_for_index_v2014.zip.zip
 ```
 
 Afterwards you need to configure the config/agdistis.en.properties file according to your prefered knowledge base. Especially, configure those two lines:
