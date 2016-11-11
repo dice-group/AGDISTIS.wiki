@@ -1,13 +1,13 @@
 We deployed AGDISTIS as a RESTful service reachable via the following command:
 
 ```shell
-curl --data-urlencode "text='The <entity>University of Leipzig</entity> in <entity>Barack Obama</entity>.'" -d type='agdistis' http://139.18.2.164:8080/AGDISTIS
+curl --data-urlencode "text='The <entity>University of Leipzig</entity> in <entity>Barack Obama</entity>.'" -d type='agdistis' http://titan.informatik.uni-leipzig.de:8080/AGDISTIS
 ```
 
 or if you want to use a larger text file:
 
 ```shell
-curl --data-urlencode "text@test.txt" -d type=agdistis http://139.18.2.164:8080/AGDISTIS
+curl --data-urlencode "text@test.txt" -d type=agdistis http://titan.informatik.uni-leipzig.de:8080/AGDISTIS
 ```
 **Please note that every entity you need disambiguated must be recognized beforehand since AGDISTIS is only a entity linker**
 
