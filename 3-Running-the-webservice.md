@@ -23,6 +23,18 @@ mvn tomcat:run
 ```
 Now a webservice is running on localhost:8080
 
+### Running with Docker
+
+1. Pull image from docker hub using `docker pull aksw/agdistis`
+2. Download or build an index
+3. Run AGDISTIS while attaching an index as volume using ```docker run -d -p 8080:8080 -v `pwd`/indexdbpedia_en_2014:/usr/local/tomcat/index aksw/agdistis```
+
+### Create your own docker image
+
+1. Clone this repo
+2. Build application war by running `mvn package -Dmaven.test.skip=true`
+3. Build docker image by running `docker build -t aksw/agdistis .`
+
 ### Running from source in Java
 
 The easiest way of running AGDISTIS from source is to have a look at the Java Class [AGDISTISTest.java](https://github.com/AKSW/AGDISTIS/blob/master/src/test/java/AGDISTISTest.java).
