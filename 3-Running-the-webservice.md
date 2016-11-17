@@ -25,9 +25,9 @@ Now a webservice is running on localhost:8080
 
 ### Running with Docker
 
-1. Pull image from docker hub using `docker pull aksw/agdistis`
-2. Download or build an index
-3. Run AGDISTIS while attaching an index as volume using ```docker run -d -p 8080:8080 -v `pwd`/indexdbpedia_en_2014:/usr/local/tomcat/index aksw/agdistis```
+1. Pull image from docker hub using `docker pull aksw/agdistis` (https://hub.docker.com/r/aksw/agdistis/)
+2. Download (see above) or build an index and rename it if needed to index
+3. Run AGDISTIS while attaching an index as volume using ```docker run -d -p 8080:8080 -v `pwd`/index:/usr/local/tomcat/index aksw/agdistis```
 
 ### Create your own docker image
 
