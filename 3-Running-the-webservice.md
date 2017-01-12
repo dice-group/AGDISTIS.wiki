@@ -14,7 +14,7 @@ wget http://titan.informatik.uni-leipzig.de/rusbeck/agdistis/zh/indexdbpedia_zh_
 
 ```
 
-Newest indexex from DBpedia dump 2016-04. Note, Chinese index could not be created because there are missing files from DBpedia dump.
+Newest indexes from DBpedia dump 2016-04. Note, Chinese index could not be created because there are missing files from DBpedia dump.
 
 ```shell
 cd AGDISTIS
