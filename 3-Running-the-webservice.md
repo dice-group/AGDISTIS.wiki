@@ -14,6 +14,15 @@ wget http://titan.informatik.uni-leipzig.de/rusbeck/agdistis/zh/indexdbpedia_zh_
 
 ```
 
+Newest indexex from DBpedia dump 2016-04. Note, Chinese index could not be created because there are missing files from DBpedia dump.
+
+```shell
+cd AGDISTIS
+wget http://titan.informatik.uni-leipzig.de/dmoussallem/indexdbpedia_en_2016.zip
+wget http://titan.informatik.uni-leipzig.de/dmoussallem/indexdbpedia_de_2016.zip
+
+```
+
 3) Edit the src/main/resources/config/agdistis.properties file according to your settings.
 
 4) For running AGDISTIS on your machine go to the root directory of AGDISTIS and execute
