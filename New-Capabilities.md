@@ -19,13 +19,17 @@ New capabilities in agdistis.properties file
 popularity=false
 
 **#Choose a graph-based algorithm** ("hits" or "pagerank")
+
 algorithm=hits
 
 **#Enable search by context** (In case, you have created the index by context regarding our creator.)
+
 context=true
 
 **#Enable search by acronyms** (In case, you desire to filter acronyms and give them a high probability).
+
 acronym=false
 
 **#Enable to find common entities** (in case, you desire to find more than ORGANIZATION, PLACEs and PERSONs as type then you can change it to "true").
+
 commonEntities=false
