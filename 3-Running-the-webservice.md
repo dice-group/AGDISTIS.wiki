@@ -5,7 +5,7 @@
 git clone https://github.com/AKSW/AGDISTIS.git
 ```
 
-2) The important data for runnning AGDISTIS on DBpedia is stored in a Lucene 4.4 Index. You should **download one of** the following indizes into you AGDISTIS clone:
+2) The important data for running AGDISTIS on DBpedia is stored in a Lucene 4.4 Index. You should **download one of** the following indices into you AGDISTIS clone:
 ```shell
 cd AGDISTIS
 wget http://titan.informatik.uni-leipzig.de/rusbeck/agdistis/en/indexdbpedia_en_2014.7z
@@ -79,17 +79,18 @@ wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/de/disambiguations_
 wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/de/labels_de.ttl.bz2
 wget http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/de/redirects_transitive_de.ttl.bz2
 ```
-The chinese DBpedia version 2014 is incomplete as of 09/16/2014. Therefore, we provide the needed files on our server and some on the central DBpedia server. (disambiguations_zh.ttl is missing at all):
+The Chinese DBpedia version 2014 is incomplete as of 09/16/2014. Therefore, we provide the needed files on our server and some on the central DBpedia server. (disambiguations_zh.ttl is missing at all):
 ```shell
 wget http://titan.informatik.uni-leipzig.de/rusbeck/agdistis/zh/zh_resources_files_for_index_v2014.zip.zip
 ```
 
 ### Create your own context index
 
-All files from a given Knowledge Base should be downloaded. But, the user needs to separate the file which contains labels from the others. Then, the user has to create a subfolder called "update" contaning the other files. 
+All files from a given Knowledge Base should be downloaded and the user has to create a folder called context inside the same folder from the other main index(explained above). But, the user also needs to separate the file which contains labels from the others. Then, the user creates a subfolder called "update" containing the other files. For example:
 
-Uses cases: DBPedia has natural language uri then we are able to extract label from them. But, Wikidata we need to set a endpoint, because the entities just contain codes. Thus, we have to perform a SPARQL query for finding their rdfs:labels. The endpoint is set in agdistis.properties file e.g endpoint=https://query.wikidata.org/sparql
+folderWithTTLFiles=</Path/to/folder/context> 
 
+Uses cases: DBPedia has natural language URIs then we are able to extract label from them. But, Wikidata and other such as BabelNet just contain codes. Thus, we need to set an endpoint and perform a SPARQL query for gathering their rdfs:label. The endpoint is set in agdistis.properties file e.g endpoint=https://query.wikidata.org/sparql
 
 Afterwards you need to configure the config/agdistis.en.properties file according to your prefered knowledge base. Especially, configure those two lines:
 ```shell
