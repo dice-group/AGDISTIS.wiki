@@ -4,6 +4,6 @@
 2. [Asking the AGDISTIS webservice](https://github.com/AKSW/AGDISTIS/wiki/2-Asking-the-webservice)
 3. [Running your own AGDISTIS webservice](https://github.com/AKSW/AGDISTIS/wiki/3-Running-the-webservice)
 4. [Improvement ideas for AGIDISTIS ](https://github.com/AKSW/AGDISTIS/wiki/4-Possible-Improvements-of-AGDISTIS)
-
+5. [New Capabilities](https://github.com/AKSW/AGDISTIS/wiki/5---New-Capabilities)
 
 ![](http://139.18.2.164/rusbeck/agdistis/agdistislogo.png)
