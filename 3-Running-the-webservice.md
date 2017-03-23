@@ -84,6 +84,13 @@ The chinese DBpedia version 2014 is incomplete as of 09/16/2014. Therefore, we p
 wget http://titan.informatik.uni-leipzig.de/rusbeck/agdistis/zh/zh_resources_files_for_index_v2014.zip.zip
 ```
 
+### Create your own context index
+
+All files from a given Knowledge Base should be downloaded. But, the user needs to separate the file which contains labels from the others. Then, the user has to create a subfolder called "update" contaning the other files. 
+
+Uses cases: DBPedia has natural language uri then we are able to extract label from them. But, Wikidata we need to set a endpoint, because the entities just contain codes. Thus, we have to perform a SPARQL query for finding their rdfs:labels. The endpoint is set in agdistis.properties file e.g endpoint=https://query.wikidata.org/sparql
+
+
 Afterwards you need to configure the config/agdistis.en.properties file according to your prefered knowledge base. Especially, configure those two lines:
 ```shell
 folderWithTTLFiles=</Path/to/folder>
