@@ -18,17 +18,17 @@ Newest indexes from DBpedia dump 2016-04. Note, Chinese index could not be creat
 
 ```shell
 cd AGDISTIS
-wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/en/indexdbpedia_en_2016.zip
-wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/en/index_bycontext.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index_2016-04/en/indexdbpedia_en_2016.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index_2016-04/en/index_bycontext.zip
 
-wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/de/indexdbpedia_de_2016.zip
-wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/de/index_bycontext.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index_2016-04/de/indexdbpedia_de_2016.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index_2016-04/de/index_bycontext.zip
 
-wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/fr/indexdbpedia_fr_2016.zip
-wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/es/indexdbpedia_es_2016.zip
-wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/it/indexdbpedia_it_2016.zip
-wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/ja/indexdbpedia_ja_2016.zip
-wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/nl/indexdbpedia_nl_2016.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index_2016-04/fr/indexdbpedia_fr_2016.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index_2016-04/es/indexdbpedia_es_2016.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index_2016-04/it/indexdbpedia_it_2016.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index_2016-04/ja/indexdbpedia_ja_2016.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index_2016-04/nl/indexdbpedia_nl_2016.zip
 
 ```
 
