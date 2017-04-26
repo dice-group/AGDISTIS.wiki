@@ -18,17 +18,17 @@ Newest indexes from DBpedia dump 2016-04. Note, Chinese index could not be creat
 
 ```shell
 cd AGDISTIS
-wget http://titan.informatik.uni-leipzig.de/dmoussallem/dbpedia_index/en/indexdbpedia_en_2016.zip
-wget http://titan.informatik.uni-leipzig.de/dmoussallem/dbpedia_index/en/index_bycontext.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/en/indexdbpedia_en_2016.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/en/index_bycontext.zip
 
-wget http://titan.informatik.uni-leipzig.de/dmoussallem/dbpedia_index/de/indexdbpedia_de_2016.zip
-wget http://titan.informatik.uni-leipzig.de/dmoussallem/dbpedia_index/de/index_bycontext.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/de/indexdbpedia_de_2016.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/de/index_bycontext.zip
 
-wget http://titan.informatik.uni-leipzig.de/dmoussallem/dbpedia_index/fr/indexdbpedia_fr_2016.zip
-wget http://titan.informatik.uni-leipzig.de/dmoussallem/dbpedia_index/es/indexdbpedia_es_2016.zip
-wget http://titan.informatik.uni-leipzig.de/dmoussallem/dbpedia_index/it/indexdbpedia_it_2016.zip
-wget http://titan.informatik.uni-leipzig.de/dmoussallem/dbpedia_index/ja/indexdbpedia_ja_2016.zip
-wget http://titan.informatik.uni-leipzig.de/dmoussallem/dbpedia_index/nl/indexdbpedia_nl_2016.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/fr/indexdbpedia_fr_2016.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/es/indexdbpedia_es_2016.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/it/indexdbpedia_it_2016.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/ja/indexdbpedia_ja_2016.zip
+wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/dbpedia_index/nl/indexdbpedia_nl_2016.zip
 
 ```
 
