@@ -65,6 +65,7 @@ German example:
 docker run -d \
   --name agdistis \
   -v `pwd`/indexdbpedia_de_2016:/usr/local/tomcat/index \
+  -v `pwd`/index_bycontext:/usr/local/tomcat/index_bycontext \
   -p 8080:8080 \
   -e AGDISTIS_NODE_TYPE=http://de.dbpedia.org/resource/ \
   -e AGDISTIS_EDGE_TYPE=http://dbpedia.org/ontology/ \
