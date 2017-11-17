@@ -57,8 +57,6 @@ docker run -d \
   aksw/agdistis:latest
 ```
 
-```docker run -d -p 8080:8080 -v `pwd`/index:/usr/local/tomcat/index aksw/agdistis```
-
 ### Create your own docker image
 
 1. Clone this repo
