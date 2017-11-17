@@ -46,6 +46,9 @@ Now a webservice is running on localhost:8080
 1. Pull image from docker hub using `docker pull aksw/agdistis` (https://hub.docker.com/r/aksw/agdistis/)
 2. Download (see above) or build an index and rename it if needed to index
 3. Run AGDISTIS while attaching an index as volume using 
+4. Adapt your language/knowledgebase settings for using it
+
+English example:
 ```
 docker run -d \
   --name agdistis \
@@ -56,7 +59,17 @@ docker run -d \
   -e AGDISTIS_BASE_URI=http://dbpedia.org \
   aksw/agdistis:latest
 ```
-
+German example:
+```
+docker run -d \
+  --name agdistis \
+  -v `pwd`/indexdbpedia_de_2016:/usr/local/tomcat/index \
+  -p 8080:8080 \
+  -e AGDISTIS_NODE_TYPE=http://de.dbpedia.org/resource/ \
+  -e AGDISTIS_EDGE_TYPE=http://dbpedia.org/ontology/ \
+  -e AGDISTIS_BASE_URI=http://dbpedia.org \
+  aksw/agdistis:latest
+```
 ### Create your own docker image
 
 1. Clone this repo
