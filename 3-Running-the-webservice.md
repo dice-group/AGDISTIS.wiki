@@ -1,4 +1,4 @@
-### Run your own webservice
+# Run your own webservice
 
 1) Download AGDISTIS
 ```shell
@@ -41,11 +41,23 @@ mvn tomcat:run
 ```
 Now a webservice is running on localhost:8080
 
-### Running with Docker
+## Running with Docker
 
 1. Pull image from docker hub using `docker pull aksw/agdistis` (https://hub.docker.com/r/aksw/agdistis/)
 2. Download (see above) or build an index and rename it if needed to index
-3. Run AGDISTIS while attaching an index as volume using ```docker run -d -p 8080:8080 -v `pwd`/index:/usr/local/tomcat/index aksw/agdistis```
+3. Run AGDISTIS while attaching an index as volume using 
+```
+docker run -d \
+  --name agdistis \
+  -v `pwd`/indexdbpedia_en_2016:/usr/local/tomcat/index \
+  -p 8080:8080 \
+  -e AGDISTIS_NODE_TYPE=http://dbpedia.org/resource/ \
+  -e AGDISTIS_EDGE_TYPE=http://dbpedia.org/ontology/ \
+  -e AGDISTIS_BASE_URI=http://dbpedia.org \
+  aksw/agdistis:latest
+```
+
+```docker run -d -p 8080:8080 -v `pwd`/index:/usr/local/tomcat/index aksw/agdistis```
 
 ### Create your own docker image
 
@@ -53,11 +65,11 @@ Now a webservice is running on localhost:8080
 2. Build application war by running `mvn package -Dmaven.test.skip=true`
 3. Build docker image by running `docker build -t aksw/agdistis .`
 
-### Running from source in Java
+## Running from source in Java
 
 The easiest way of running AGDISTIS from source is to have a look at the Java Class [AGDISTISTest.java](https://github.com/AKSW/AGDISTIS/blob/master/src/test/java/AGDISTISTest.java).
 
-### Create your own index
+## Create your own index
 
 To create your own index you have to git clone AGDISTIS and additionally files for your ontology comprising rdf:type, rdfs:label and meaning full object properties. 
 
