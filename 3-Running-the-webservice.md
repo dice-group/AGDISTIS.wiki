@@ -65,6 +65,8 @@ docker run -d \
   -e AGDISTIS_BASE_URI=http://dbpedia.org \
   aksw/agdistis:latest
 ```
+If you have a context index (index_bycontent, like in this example) add -e AGDISTIS_CONTEXT=True
+
 ### Create your own docker image
 
 1. Clone this repo
