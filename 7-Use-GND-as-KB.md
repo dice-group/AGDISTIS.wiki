@@ -5,7 +5,7 @@ This page is under construction
 Use following settings:
 `usePredeicateList=true`, `predicateList=http://d-nb.info/standards/elementset/gnd#[predicate_1],...,http://d-nb.info/standards/elementset/gnd#[predicate_n]` and `commonEntities=true`
 
-**blankNodeMatching** enables creating the index from KNs which uses blank nodes as references. 
+**blankNodeMatching** enables creating the index from KNs which uses blank nodes as references. `blankNodeMatching=true`
 For instance:
 
 
