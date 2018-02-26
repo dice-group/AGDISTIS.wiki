@@ -6,16 +6,17 @@ This page is under construction
 **blankNodeMatching** enables creating the index with uses blank nodes as refferences. 
 For instance:
 
-` <http://d-nb.info/gnd/XXXXXXXXXXXXXXXXXXXX> a gndo:DifferentiatedPerson ;
 
-       gndo:gndIdentifier "XXX" ;
+    <http://d-nb.info/gnd/XXXXXXXXXXXXXXXXXXXX> a gndo:DifferentiatedPerson ;
 
-       gndo:preferredNameForThePerson "Doe, Jon" ;
+         gndo:gndIdentifier "XXX" ;
 
-       gndo:preferredNameEntityForThePerson _:node1234 .
+         gndo:preferredNameForThePerson "Doe, Jon" ;
 
- _:node1234 gndo:forename "Jon" ;
+         gndo:preferredNameEntityForThePerson _:node1234 .
 
-       gndo:surname "Doe" .`
+    _:node1234 gndo:forename "Jon" ;
+         gndo:surname "Doe" .
 
-**create Index from gz files** use `readFromGz=true`
+
+**create Index from gz files** use `readFromGz=true` to build a Triple Index with compressed .gz files 
