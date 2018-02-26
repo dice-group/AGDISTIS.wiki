@@ -1,9 +1,11 @@
 This page is under construction
 # New capabilities in agdistis.properties file
-**Predicate List** enables to search for canditates with predicates definded in a List use following settings:
+**Predicate List** enables to search for canditates with predicates definded in predicateList. 
+
+Use following settings:
 `usePredeicateList=true`, `predicateList=http://d-nb.info/standards/elementset/gnd#[predicate_1],...,http://d-nb.info/standards/elementset/gnd#[predicate_n]` and `commonEntities=true`
 
-**blankNodeMatching** enables creating the index with uses blank nodes as refferences. 
+**blankNodeMatching** enables creating the index from KNs which uses blank nodes as references. 
 For instance:
 
 
