@@ -6,7 +6,7 @@ This page is under construction
 **blankNodeMatching** enables creating the index with uses blank nodes as refferences. 
 For instance:
 
-``<http://d-nb.info/gnd/XXXXXXXXXXXXXXXXXXXX> a gndo:DifferentiatedPerson ;
+  <http://d-nb.info/gnd/XXXXXXXXXXXXXXXXXXXX> a gndo:DifferentiatedPerson ;
 
        gndo:gndIdentifier "XXX" ;
 
@@ -14,8 +14,8 @@ For instance:
 
        gndo:preferredNameEntityForThePerson _:node1234 .
 
-_:node1234 gndo:forename "Jon" ;
+  _:node1234 gndo:forename "Jon" ;
 
-       gndo:surname "Doe" .``
+       gndo:surname "Doe" .
 
 **create Index from gz files** use `readFromGz=true`
