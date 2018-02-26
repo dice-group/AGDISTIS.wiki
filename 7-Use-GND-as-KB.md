@@ -7,16 +7,11 @@ This page is under construction
 For instance:
 
 <http://d-nb.info/gnd/XXXXXXXXXXXXXXXXXXXX> a gndo:DifferentiatedPerson ;
-
        gndo:gndIdentifier "XXX" ;
-   
        gndo:preferredNameForThePerson "Doe, Jon" ;
-
        gndo:preferredNameEntityForThePerson _:node1234 .
 
-
 _:node1234 gndo:forename "Jon" ;
-
        gndo:surname "Doe" .
 
 **create Index from gz files** use `readFromGz=true`
