@@ -5,12 +5,18 @@ This page is under construction
 
 **blankNodeMatching** enables creating the index with uses blank nodes as refferences. 
 For instance:
+
 <http://d-nb.info/gnd/1062324536> a gndo:DifferentiatedPerson ;
+
 ``gndo:gndIdentifier "XXX" ;
+
 ``gndo:preferredNameForThePerson "Doe, Jon" ;
+
 ``gndo:preferredNameEntityForThePerson _:node1234 .
 
+
 _:node1234 gndo:forename "Jon" ;
+
 ``gndo:surname "Doe" .
 
 **create Index from gz files** use `readFromGz=true`
