@@ -3,7 +3,8 @@ This page is under construction
 **Predicate List** enables to search for canditates with predicates definded in a List use following settings:
 `usePredeicateList=true`, `predicateList=http://d-nb.info/standards/elementset/gnd#[predicate_1],...,http://d-nb.info/standards/elementset/gnd#[predicate_n]` and `commonEntities=true`
 
-**blankNodeMatching** enables creating the index with uses blank nodes as refferences. The for instance:
+**blankNodeMatching** enables creating the index with uses blank nodes as refferences. 
+For instance:
 <http://d-nb.info/gnd/1062324536> a gndo:DifferentiatedPerson ;
 	gndo:gndIdentifier "XXX" ;
 	gndo:preferredNameForThePerson "Doe, Jon" ;
