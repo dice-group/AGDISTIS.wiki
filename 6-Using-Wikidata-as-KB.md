@@ -1,24 +1,13 @@
 This page is under construction
 ## Index data
-Index created from : `https://tools.wmflabs.org/wikidata-exports/rdf/exports/20160801/dump_download.html`
+Index created from: `https://dumps.wikimedia.org/wikidatawiki/entities`
 
 - RDF dump of all item labels, descriptions, and aliases in all languages:
- `https://tools.wmflabs.org/wikidata-exports/rdf/exports/20160801/wikidata-terms.nt.gz`
-- RDF dump of all Wikidata property definitions, including datatypes, labels, descriptions, and aliases.
- `https://tools.wmflabs.org/wikidata-exports/rdf/exports/20160801/wikidata-properties.nt.gz`
-- RDF dump of all statements, complete with references and qualifiers.
- `https://tools.wmflabs.org/wikidata-exports/rdf/exports/20160801/wikidata-statements.nt.gz`
+ `https://dumps.wikimedia.org/wikidatawiki/entities/latest-all.ttl.gz`
 
 ## Disclaimer: 
  
-The dumps differ substantially from the online version. The predicates, in the dumps, are assinged as entities then it may affect the results of a disambiguation process due to wikidata's topology. 
-
-For example:
-
-- From web, e.g., Barack Obama -> https://www.wikidata.org/wiki/Q76 contains this triple 
-<http://www.wikidata.org/entity/Q76> <http://www.wikidata.org/prop/direct/P2283> <http://www.wikidata.org/entity/Q7212330> .
-
-- However, from the dump, it is -> <http://www.wikidata.org/entity/Q76> <http://www.wikidata.org/entity/P2283v> <http://www.wikidata.org/entity/Q7212330>
+The dumps differ substantially from the online version. The predicates, in the dumps, are assigned as entities then it may affect the results of a disambiguation process due to wikidata's topology. 
 
 ## Get the data and run 
 Get the data via: `wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/wikidata/index_wikidata_en.zip`
