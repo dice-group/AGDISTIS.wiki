@@ -6,6 +6,6 @@
 4. [Improvement ideas for AGDISTIS ](https://github.com/AKSW/AGDISTIS/wiki/4-Possible-Improvements-of-AGDISTIS)
 5. [New Capabilities based on MAG approach ](https://github.com/AKSW/AGDISTIS/wiki/5---New-Capabilities)
 6. [Using Wikidata as KB ](https://github.com/dice-group/AGDISTIS/wiki/6-Using-Wikidata-as-KB)
-7. [use GND as KB ](https://github.com/AKSW/AGDISTIS/wiki/5---New-Capabilities)
+7. [use GND as KB ](https://github.com/dice-group/AGDISTIS/wiki/7-Use-GND-as-KB)
 
 ![](http://139.18.2.164/rusbeck/agdistis/agdistislogo.png)
