@@ -1,6 +1,6 @@
 Wikidata comprises different version languages as Wikipedia, however, it assigns global identifiers to the resources differently as DBpedia. For example, Barack Obama has its identifier as Q76 (https://www.wikidata.org/entity/Q76) independently in which language the resource is described. What matters are the labels thus after downloading the data, we remove the languages tags that we do not need. The steps for creating the Wikidata index follows below:  
 
-## 1) Download the data from: 
+### 1) Download the data from: 
 
 `https://dumps.wikimedia.org/wikidatawiki/entities`
 We recommend downloading the file in Ntriples(nt) format.
