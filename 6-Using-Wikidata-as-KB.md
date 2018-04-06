@@ -15,10 +15,16 @@ sed '/@de/d;/@fr/d;/@it/d;/@eo/d;/@pl/d;/@ru/d;/@ja/d;/@zh/d;/@es/d;/@nl/d;/@af/
  
 
 
-## You can also download the pre-built index directly from our server and run it locally using the following command:
+## You can also download the pre-built index directly from our server and run it locally, but before you need to follow the following steps.
+
+1) Wikidata does not use `rdfs:type` as a property to indicate type, it uses `http://www.wikidata.org/prop/direct/P31`. Thus, you need to change the predicate type search in `https://github.com/dice-group/AGDISTIS/blob/master/src/main/java/org/aksw/agdistis/algorithm/DomainWhiteLister.java#L41` before using the whitelist parameter.
+
+2) you need to include the types that you want to find, for example, Person is http://www.wikidata.org/entity/Q5; Organization is http://www.wikidata.org/entity/Q43229; Location there are a variety of types, but you can start by http://www.wikidata.org/entity/Q515 and http://www.wikidata.org/entity/Q183
+ 
+3) you can run it using the following command:
 `mvn clean package tomcat:run -DskipTests` 
 
-Get the data via: `wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/wikidata/index_wikidata_en.zip`
+Get the data via: `wget http://hobbitdata.informatik.uni-leipzig.de/agdistis/wikidata/new_index_wikidata_en.zip`
 
 ## agdistis.properties follows.
 ```
@@ -27,7 +33,7 @@ index2=index_bycontext
 
 #used to prune edges
 nodeType=http://www.wikidata.org/entity/
-edgeType=http://www.wikidata.org/prop/
+edgeType=http://www.wikidata.org/prop/direct/
 baseURI =http://www.wikidata.org
 #SPARQL endpoint to retrieve domain and range information
 endpoint=https://query.wikidata.org/
@@ -56,7 +62,7 @@ context=false
 acronym=false
 
 #Enable to find common entities
-commonEntities=true
+commonEntities=false
 
 # IMPORTANT for creating an own index
 
