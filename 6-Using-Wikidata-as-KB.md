@@ -76,3 +76,7 @@ You can test your running AGDISTIS via:
 ```
 curl --data-urlencode "text='<entity>Barack Obama</entity>.'" -d type='agdistis' http://localhost:8080/AGDISTIS
 ```
+
+###Disclaimer 
+
+The dumps differ substantially from the online version. The predicates, in the dumps, are assigned as entities then it may affect the results of a disambiguation process due to Wikidata's topology.
