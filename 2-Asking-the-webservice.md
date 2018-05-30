@@ -12,9 +12,11 @@ curl --data-urlencode "text@test.txt" -d type=agdistis http://akswnc9.informatik
 **Please note that every entity you need disambiguated must be recognized beforehand since AGDISTIS is only a entity linker**
 
 There are also multilingual endpoints due to the MAG extension:
+
 English (EN)
 ```shell
 curl --data-urlencode "text='<entity>Barack Obama</entity> is in <entity>Leipzig</entity>.'" -d type='agdistis' http://akswnc9.informatik.uni-leipzig.de:8113/AGDISTIS
+
 German (DE)
 ```shell
 curl --data-urlencode "text='<entity>Barack Obama</entity> is in <entity>Leipzig</entity>.'" -d type='agdistis' http://akswnc9.informatik.uni-leipzig.de:8114/AGDISTIS
