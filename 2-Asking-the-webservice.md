@@ -37,11 +37,22 @@ Japanese (JA)
 ```shell
 curl --data-urlencode "text='<entity>Barack Obama</entity> is in <entity>Leipzig</entity>.'" -d type='agdistis' http://akswnc9.informatik.uni-leipzig.de:8118/AGDISTIS
 ```
-Netherlands (NL)
+Dutch (NL)
 ```shell
 curl --data-urlencode "text='<entity>Barack Obama</entity> is in <entity>Leipzig</entity>.'" -d type='agdistis' http://akswnc9.informatik.uni-leipzig.de:8119/AGDISTIS
 ```
-
+Portuguese (PT)
+```shell
+curl --data-urlencode "text='<entity>Barack Obama</entity> is in <entity>Leipzig</entity>.'" -d type='agdistis' http://akswnc9.informatik.uni-leipzig.de:8220/AGDISTIS
+```
+Chinese (ZH)
+```shell
+curl --data-urlencode "text='<entity>Barack Obama</entity> is in <entity>Leipzig</entity>.'" -d type='agdistis' http://139.18.2.164:8080/AGDISTIS_ZH
+```
+English Wikidata (EN)
+```shell
+curl --data-urlencode "text='<entity>Barack Obama</entity> is in <entity>Leipzig</entity>.'" -d type='agdistis' http://akswnc9.informatik.uni-leipzig.de:8221/AGDISTIS
+```
 ### Disclaimer
 
 The deployed webservice does not reflect the optimal parametrization of AGDISTIS as published.
