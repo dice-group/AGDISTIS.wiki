@@ -20,7 +20,7 @@ The best is to convert from nt to ttl, because our creator only deals with `ttl`
 
 1) Wikidata does not use `rdfs:type` as a property to indicate type, it uses `http://www.wikidata.org/prop/direct/P31`. Thus, you need to change the predicate type search in `https://github.com/dice-group/AGDISTIS/blob/master/src/main/java/org/aksw/agdistis/algorithm/DomainWhiteLister.java#L41` before using the whitelist parameter.
 
-2) you need to include the types that you want to find, for example, Person is http://www.wikidata.org/entity/Q5; Organization is http://www.wikidata.org/entity/Q43229; Location there are a variety of types, but you can start by http://www.wikidata.org/entity/Q515 and http://www.wikidata.org/entity/Q183
+2) you need to include the types that you want to find, for example, Person is http://www.wikidata.org/entity/Q5; Organization is http://www.wikidata.org/entity/Q43229; Location there are a variety of types, but you can start by http://www.wikidata.org/entity/Q515 and http://www.wikidata.org/entity/Q6256
  
 3) you can run it using the following command:
 `mvn clean package tomcat:run -DskipTests` 
