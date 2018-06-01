@@ -13,8 +13,6 @@ sed '/@de/d;/@fr/d;/@it/d;/@eo/d;/@pl/d;/@ru/d;/@ja/d;/@zh/d;/@es/d;/@nl/d;/@af/
 The best is to convert from nt to ttl, because our creator only deals with `ttl` files, you can convert the file using the following command `rapper -g file.nt -o turtle > file.ttl` or change our index creator in (https://github.com/dice-group/AGDISTIS/blob/master/src/main/java/org/aksw/agdistis/util/TripleIndexCreator.java#L140) to accept ntriple files, it is up to you and how powerful your machine is.
 
 ### 3) Run the index creator java class using the values from property file below.
- 
-
 
 ## You can also download the pre-built index directly from our server and run it locally, but before you need to follow the following steps.
 
@@ -76,6 +74,9 @@ You can test your running AGDISTIS via:
 ```
 curl --data-urlencode "text='<entity>Barack Obama</entity>.'" -d type='agdistis' http://localhost:8080/AGDISTIS
 ```
+###Pruning the wikidata results 
+
+Wikidata does not include in its dump the hierarchy from its ontology. So, it affects the performance of a given graph-based disambiguation algorithm while linking. One typical problem is e.g., Leipzig University is just a university in the dump and it is not an organization then you have to include all sub-classes of ORG in MAG"s ```whiteList=/config/whiteList.txt``` for linking it correctly. We queried this list in order to decrease the effort of our users. The list containing all PER, ORG and LOC classes and sub-classes can be found at ```https://hobbitdata.informatik.uni-leipzig.de/agdistis/wikidata/wikidata-per-loc-org.tsv```.
 
 ### Disclaimer 
 
