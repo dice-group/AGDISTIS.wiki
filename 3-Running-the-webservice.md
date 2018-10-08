@@ -47,10 +47,12 @@ docker run -d \
   --name agdistis \
   -v `pwd`/indexdbpedia_en_2016:/usr/local/tomcat/index \
   -v `pwd`/index_bycontext:/usr/local/tomcat/index_bycontext \
-  -p 8080:8080 \
+  -p 8113:8080 \
   -e AGDISTIS_NODE_TYPE=http://dbpedia.org/resource/ \
   -e AGDISTIS_EDGE_TYPE=http://dbpedia.org/ontology/ \
   -e AGDISTIS_BASE_URI=http://dbpedia.org \
+  -m 8G \
+  --restart always\
   aksw/agdistis:latest
 ```
 German example:
