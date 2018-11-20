@@ -4,7 +4,7 @@
 2. [Asking the AGDISTIS webservice](https://github.com/AKSW/AGDISTIS/wiki/2-Asking-the-webservice)
 3. [Running your own AGDISTIS webservice](https://github.com/AKSW/AGDISTIS/wiki/3-Running-the-webservice)
 4. [Improvement ideas for AGDISTIS ](https://github.com/AKSW/AGDISTIS/wiki/4-Possible-Improvements-of-AGDISTIS)
-5. [New Capabilities based on MAG approach ](https://github.com/AKSW/AGDISTIS/wiki/5---New-Capabilities)
+5. [New Capabilities based on MAG approach ](https://github.com/dice-group/AGDISTIS/wiki/5---New-Capabilities---MAGs)
 6. [Using Wikidata as KB ](https://github.com/dice-group/AGDISTIS/wiki/6-Using-Wikidata-as-KB)
 7. [use GND as KB ](https://github.com/dice-group/AGDISTIS/wiki/7-Use-GND-as-KB)
 
